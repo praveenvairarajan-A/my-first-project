@@ -1,0 +1,254 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "name": "John Doe",
+      "profilePic": "https://i.pravatar.cc/150?img=1",
+      "bio": "Travel | Photography | Coffee ☕",
+      "followers": 1245,
+      "following": 542
+    },
+    {
+      "id": "2",
+      "username": "emma_watson",
+      "name": "Emma Watson",
+      "profilePic": "https://i.pravatar.cc/150?img=5",
+      "bio": "Nature Lover 🌿",
+      "followers": 2380,
+      "following": 312
+    },
+    {
+      "id": "3",
+      "username": "alex_smith",
+      "name": "Alex Smith",
+      "profilePic": "https://i.pravatar.cc/150?img=8",
+      "bio": "Web Developer 💻",
+      "followers": 842,
+      "following": 421
+    }
+  ],
+  "stories": [
+    {
+      "id": "1",
+      "userId": 1,
+      "username": "john_doe",
+      "image": "https://picsum.photos/200/300?random=1"
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "username": "emma_watson",
+      "image": "https://picsum.photos/200/300?random=2"
+    },
+    {
+      "id": "3",
+      "userId": 3,
+      "username": "alex_smith",
+      "image": "https://picsum.photos/200/300?random=3"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "userId": 1,
+      "username": "john_doe",
+      "profilePic": "https://i.pravatar.cc/150?img=1",
+      "image": "https://picsum.photos/600/600?random=10",
+      "caption": "Beautiful sunset 🌅",
+      "likes": 245,
+      "comments": 32,
+      "createdAt": "2 hours ago"
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "username": "emma_watson",
+      "profilePic": "https://i.pravatar.cc/150?img=5",
+      "image": "https://picsum.photos/600/600?random=20",
+      "caption": "Weekend vibes ❤️",
+      "likes": 532,
+      "comments": 45,
+      "createdAt": "5 hours ago"
+    },
+    {
+      "id": "3",
+      "userId": 3,
+      "username": "alex_smith",
+      "profilePic": "https://i.pravatar.cc/150?img=8",
+      "image": "https://picsum.photos/600/600?random=30",
+      "caption": "Coding all day 🚀",
+      "likes": 189,
+      "comments": 21,
+      "createdAt": "1 day ago"
+    },
+    {
+      "id": "4",
+      "userId": 1,
+      "username": "john_doe",
+      "profilePic": "https://i.pravatar.cc/150?img=1",
+      "image": "https://picsum.photos/600/600?random=40",
+      "caption": "Beach time 🌊",
+      "likes": 654,
+      "comments": 88,
+      "createdAt": "2 days ago"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "postId": 1,
+      "username": "emma_watson",
+      "comment": "Amazing ❤️"
+    },
+    {
+      "id": "2",
+      "postId": 1,
+      "username": "alex_smith",
+      "comment": "Great shot!"
+    },
+    {
+      "id": "3",
+      "postId": 2,
+      "username": "john_doe",
+      "comment": "Love this!"
+    },
+    {
+      "id": "4",
+      "postId": 3,
+      "username": "emma_watson",
+      "comment": "Awesome 😍"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "gomes.io",
+    "name": "John Doe",
+    "profilePic": "https://i.pravatar.cc/150?img=1",
+    "bio": "Travel | Photography | Coffee ☕",
+    "followers": 1245,
+    "following": 542
+  },
+  "suggestions": [
+    {
+      "id": "1",
+      "username": "sarah_jones",
+      "name": "Sarah Jones",
+      "profilePic": "https://i.pravatar.cc/150?img=10"
+    },
+    {
+      "id": "2",
+      "username": "michael_brown",
+      "name": "Michael Brown",
+      "profilePic": "https://i.pravatar.cc/150?img=15"
+    },
+    {
+      "id": "3",
+      "username": "lisa_white",
+      "name": "Lisa White",
+      "profilePic": "https://i.pravatar.cc/150?img=20"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "userId": 1,
+      "username": "john_doe",
+      "profilePic": "https://i.pravatar.cc/150?img=1",
+      "image": "https://picsum.photos/600/600?random=10",
+      "caption": "Beautiful sunset 🌅",
+      "likes": 245,
+      "comments": 32,
+      "createdAt": "2 hours ago"
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "username": "emma_watson",
+      "profilePic": "https://i.pravatar.cc/150?img=5",
+      "image": "https://picsum.photos/600/600?random=20",
+      "caption": "Weekend vibes ❤️",
+      "likes": 532,
+      "comments": 45,
+      "createdAt": "5 hours ago"
+    },
+    {
+      "id": "3",
+      "userId": 3,
+      "username": "alex_smith",
+      "profilePic": "https://i.pravatar.cc/150?img=8",
+      "image": "https://picsum.photos/600/600?random=30",
+      "caption": "Coding all day 🚀",
+      "likes": 189,
+      "comments": 21,
+      "createdAt": "1 day ago"
+    },
+    {
+      "id": "4",
+      "userId": 1,
+      "username": "john_doe",
+      "profilePic": "https://i.pravatar.cc/150?img=1",
+      "image": "https://picsum.photos/600/600?random=40",
+      "caption": "Beach time 🌊",
+      "likes": 654,
+      "comments": 88,
+      "createdAt": "2 days ago"
+    }
+  ],
+  "followers": [
+    {
+      "id": "1",
+      "userId": 1,
+      "username": "john_doe",
+      "profilePic": "https://i.pravatar.cc/150?img=1",
+      "image": "https://picsum.photos/600/600?random=10",
+      "caption": "Beautiful sunset 🌅",
+      "likes": 245,
+      "comments": 32,
+      "createdAt": "2 hours ago"
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "username": "emma_watson",
+      "profilePic": "https://i.pravatar.cc/150?img=5",
+      "image": "https://picsum.photos/600/600?random=20",
+      "caption": "Weekend vibes ❤️",
+      "likes": 532,
+      "comments": 45,
+      "createdAt": "5 hours ago"
+    },
+    {
+      "id": "3",
+      "userId": 3,
+      "username": "alex_smith",
+      "profilePic": "https://i.pravatar.cc/150?img=8",
+      "image": "https://picsum.photos/600/600?random=30",
+      "caption": "Coding all day 🚀",
+      "likes": 189,
+      "comments": 21,
+      "createdAt": "1 day ago"
+    },
+    {
+      "id": "OI8B2ORT_es",
+      "username": "sarah_jones"
+    },
+    {
+      "id": "X2SFOgu6L4M",
+      "username": "lisa_white"
+    },
+    {
+      "id": "GL38UXSZSVM",
+      "username": "lisa_white"
+    },
+    {
+      "id": "7e2gRKxS64E",
+      "username": "sarah_jones"
+    },
+    {
+      "id": "hfwLwiSB0Nc",
+      "username": "sarah_jones"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
