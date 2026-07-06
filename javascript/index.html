@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todo</title>
+</head>
+<body>
+    <h2>todo list</h2>
+    <ul id="todoList">
+
+    </ul>
+            <div>
+            <input id="addTask" type="text">
+            <!-- <button id="sumbit" onclick="addTask()">Add task</button> -->
+             <button id="submit">Add Task</button>
+            </div>
+            <h3>Completed</h3>
+            <ul id="doneList"></ul>
+   
+</body>
+<script>
+
+    let submit = document.getElementById(`submit`);
+    let addTask = document.getElementById(`addTask`);
+    let todoList = document.getElementById(`todoList`);
+    let doneList = document.getElementById(`doneList`);
+    let list = new Array();
+
+    submit.addEventListener(`click`, (event)=>{
+        if(addTask.value != ``){
+            list.push(addTask.value);
+            todoList.innerHTML += `<li id="`+(list.length-1)+`"><button onclick="complete(`+(list.length-1)+`)">`+addTask.value+`</button></li>`;
+            // todoList.innerHTML += `<li id="${list.length - 1}"><button onclick="complete(${list.length - 1})">${addTask.value}</button></li>`;
+                addTask.value = ``;
+        }
+            });
+
+        function complete(id){
+        doneList.innerHTML += `<li>`+list[id]+`</li>`;
+        document.getElementById(id).style.display = "none";
+        }
+
+        function praveen(){
+            return(
+                console.log("praveen")
+            )
+        }
+
+        praveen();
+
+
+        // const (name) = => praveen{
+        //     console.log
+        // }
+
+
+        // const praveen = (name) => {
+        //     console.log(name);
+        // }
+        // const praveen = (name) => console.log(name);
+
+
+        
+
+      
+
+
+    </script>
+</html>
+
+
+
+
+
+
+
+
+
+
+
